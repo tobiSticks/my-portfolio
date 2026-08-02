@@ -26,6 +26,8 @@ import {
   Cpu,
   Youtube,
   Cast,
+  Building2,
+  ShoppingCart,
 } from 'lucide-react';
 import { Analytics } from '@vercel/analytics/react';
 
@@ -33,7 +35,7 @@ import { Analytics } from '@vercel/analytics/react';
 const portfolioData = {
   name: "Oluwatobi Adeniji",
   title: "Front-End Developer · AI Engineer · Software Developer",
-  bio: "Results-driven Front-End Developer with 2+ years of experience building production-ready web applications. Proficient in JavaScript, TypeScript, React.js, and Next.js, with a strong track record of delivering high-performance, accessible, and scalable UI systems. Currently expanding into full-stack development with Node.js and Supabase, while actively shipping AI-powered SaaS products as an indie developer. Passionate about combining technical depth, creative problem-solving, and emerging AI tooling to build impactful products one release at a time.",
+  bio: "Results-driven Front-End / Full-Stack Developer with 2+ years of experience building production-ready web applications. Proficient in React, Next.js, TypeScript, Python, and Supabase, with a strong track record of delivering high-performance, accessible, and scalable systems. Currently balancing multiple concurrent engineering roles — Techsolutions, BusyBrains Tech-Hub, and Nexapay — alongside freelance client work, while actively shipping AI-powered SaaS products as an indie developer. Passionate about combining technical depth, creative problem-solving, and emerging AI tooling to build impactful products one release at a time.",
 
   contact: {
     email: "jsoluwatobi2@gmail.com",
@@ -53,6 +55,26 @@ const portfolioData = {
   },
 
   projects: [
+    {
+      id: 10,
+      title: "BusyBrains Tech-Hub — Corporate Website",
+      icon: Building2,
+      description: "Built and shipped a tech consultancy's full corporate website end-to-end, including a ticket-style reference/tracking code system for client requests and an internal staff dashboard for managing operations. Owned the complete stack from database schema to transactional email delivery.",
+      technologies: ["Next.js 15", "Supabase", "Resend", "TypeScript", "Tailwind CSS"],
+      link: "https://busybrainstech-hub.com.ng/",
+      linkLabel: "Live Site",
+      status: "Live · Production",
+      featured: true,
+    },
+    {
+      id: 11,
+      title: "POS System — Techsolutions",
+      icon: ShoppingCart,
+      description: "Point-of-sale application in active development, taken from a Figma design system through to production implementation — covering sales flows, inventory, and transaction handling for retail use cases.",
+      technologies: ["React.js", "TypeScript", "Figma-to-Code", "Tailwind CSS"],
+      link: "CLASSIFIED",
+      status: "In Development",
+    },
     {
       id: 0,
       title: "onePost — AI Content Repurposing SaaS",
@@ -150,6 +172,22 @@ const portfolioData = {
   ],
 
   experience: [
+    {
+      type: "Work",
+      role: "Front-End / Full-Stack Developer",
+      organization: "Techsolutions",
+      date: "2026 – Present",
+      description: "Building a Point-of-Sale (POS) system from Figma design through production implementation, plus developing multiple other client web applications.",
+      icon: Briefcase,
+    },
+    {
+      type: "Work",
+      role: "Software Engineer",
+      organization: "BusyBrains Tech-Hub",
+      date: "2026 – Present",
+      description: "Built and shipped the company's full corporate website end-to-end (Next.js 15, Supabase, Resend), including a ticket-style reference code system and an internal staff dashboard.",
+      icon: Briefcase,
+    },
     {
       type: "Work",
       role: "NYSC Corp Member — Procurement Unit",
