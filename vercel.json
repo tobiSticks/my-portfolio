@@ -1,0 +1,13 @@
+{
+  "headers": [
+    {
+      "source": "/assets/Oluwatobi_Adeniji_Resume.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Oluwatobi_Adeniji_Resume.pdf\""
+        }
+      ]
+    }
+  ]
+}

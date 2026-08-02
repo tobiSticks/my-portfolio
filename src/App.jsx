@@ -9,7 +9,7 @@ import {
   Github,
   Award,
   Calendar,
-  Download,
+  Eye,
   School,
   Briefcase,
   Database,
@@ -41,7 +41,7 @@ const portfolioData = {
     email: "jsoluwatobi2@gmail.com",
     linkedin: "https://www.linkedin.com/in/oluwatobiadebayo-2b5514397",
     github: "https://github.com/tobiSticks",
-    cvUrl: "./assets/Oluwatobi_Adeniji_CV.pdf",
+    cvUrl: "./assets/Oluwatobi_Adeniji_Resume.pdf",
   },
 
   skills: {
@@ -347,11 +347,11 @@ export default function App() {
             ))}
             <a
               href={portfolioData.contact.cvUrl}
+              target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold rounded-lg text-white bg-indigo-600 hover:bg-indigo-700 transition duration-150 shadow-sm ml-2"
-              download="Oluwatobi_Adeniji_CV.pdf"
             >
-              Download CV <Download className="w-4 h-4" />
+              View CV <Eye className="w-4 h-4" />
             </a>
           </div>
 
@@ -381,12 +381,12 @@ export default function App() {
               ))}
               <a
                 href={portfolioData.contact.cvUrl}
+                target="_blank"
                 rel="noopener noreferrer"
                 onClick={handleLinkClick}
-                download="Oluwatobi_Adeniji_CV.pdf"
                 className="flex items-center justify-center gap-2 w-full px-4 py-2.5 mt-3 text-sm font-semibold rounded-lg text-white bg-indigo-600 hover:bg-indigo-700 transition"
               >
-                Download CV <Download className="w-4 h-4" />
+                View CV <Eye className="w-4 h-4" />
               </a>
             </div>
           </div>
