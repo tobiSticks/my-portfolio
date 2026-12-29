@@ -1,1 +1,62 @@
 @import "tailwindcss";
+@import "@fontsource-variable/archivo/wdth.css";
+
+/* Palette sampled from the portrait: suit, backdrop, tie stripes. */
+@theme {
+  --color-ink: #1e1b1f;
+  --color-smoke: #625d63;
+  --color-ash: #efecee;
+  --color-line: #d8d3d7;
+  --color-wine: #4a0e1c;
+  --color-wine-deep: #360812;
+  --color-crimson: #b8142f;
+  --color-silver: #d5d1d4;
+  --font-sans: "Archivo Variable", "Helvetica Neue", Arial, sans-serif;
+  --ease-sweep: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { background: #fff; color: var(--color-ink); overflow-x: clip; }
+
+.display { font-stretch: 118%; font-weight: 750; letter-spacing: -0.025em; line-height: 1.02; text-wrap: balance; }
+
+:focus-visible { outline: 3px solid var(--color-crimson); outline-offset: 3px; }
+.on-dark :focus-visible, .on-dark:focus-visible { outline-color: #fff; }
+
+/* Link underline that wipes through on hover. */
+.wipe {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat;
+  transition: background-size 0.35s var(--ease-sweep);
+  padding-bottom: 2px;
+}
+@media (hover: hover) {
+  .wipe:hover { animation: wipe 0.6s var(--ease-sweep); }
+}
+@keyframes wipe {
+  0% { background-size: 100% 1px; background-position: 100% 100%; }
+  49% { background-size: 0 1px; background-position: 100% 100%; }
+  50% { background-size: 0 1px; background-position: 0 100%; }
+  100% { background-size: 100% 1px; background-position: 0 100%; }
+}
+
+/* Button fill arrives as a diagonal stripe, matching the hero sweep. */
+.btn {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+  min-height: 3rem; padding: 0 1.4rem; font-weight: 650; border-radius: 2px;
+  transition: color 0.35s;
+}
+.btn::before {
+  content: ""; position: absolute; inset: 0 -30%; z-index: -1;
+  background: var(--fill); transform: translateX(-115%) skewX(-22deg);
+  transition: transform 0.45s var(--ease-sweep);
+}
+@media (hover: hover) {
+  .btn:hover { color: var(--hover-ink); }
+  .btn:hover::before { transform: translateX(0) skewX(-22deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
