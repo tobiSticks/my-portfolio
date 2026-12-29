@@ -5,7 +5,7 @@ export const profile = {
     "I build payment, point-of-sale and logistics products, from the interface your customers tap to the database underneath.",
   email: "jsoluwatobi2@gmail.com",
   phone: "+234 707 368 6955",
-  linkedin: "https://www.linkedin.com/in/oluwatobi-adebayo-2b5514397/",
+  linkedin: "https://www.linkedin.com/in/oluwatobi-adebayo-adeniji-2b5514397/",
   github: "https://github.com/tobiSticks",
   cv: "./assets/Oluwatobi_Adeniji_Resume.pdf",
 };
